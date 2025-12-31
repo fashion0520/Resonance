@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Resonance/static/css/main.d04ab8bb.css",
+    "main.js": "/Resonance/static/js/main.5c237c34.js",
+    "index.html": "/Resonance/index.html",
+    "main.d04ab8bb.css.map": "/Resonance/static/css/main.d04ab8bb.css.map",
+    "main.5c237c34.js.map": "/Resonance/static/js/main.5c237c34.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d04ab8bb.css",
+    "static/js/main.5c237c34.js"
+  ]
+}
